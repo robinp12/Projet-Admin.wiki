@@ -24,8 +24,10 @@ La configuration se passera alors dans le dossier /etc/nginx/
 Il a fallu créer les fichiers de chaque site dans le dossier "sites-available" et faire un lien avec le dossier "sites-enabled".
 
 Difficultés : 
+
 Il a ete difficile pour nous de comprendre comment mettre en place ces serveurs car nous n'avons jamais eu de pratique dans ce domaine. Il a donc fallu faire beaucoup de recherches sur internet pour pouvoir assimiler nos connaissances et en apprendre d'avantage, avoir quelques exemples pour ensuite corriger nos erreurs.
 
 Problèmes : 
+
 Le serveur DNS n’étant pas encore effectif, nous n'arrivons pas a atteindre les sites web grâce a leur nom mais ils sont accessible grâce a l'ip et le chemin pour chaque fichier de site. (ex: 51.77.145.128/wt3.ephec-ti.be/html/index.html)
 
