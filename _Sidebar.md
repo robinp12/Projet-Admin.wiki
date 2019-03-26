@@ -3,7 +3,7 @@
   * [Avancement](https://github.com/robinp12/Projet-Admin/wiki/Mission-1---Avancement)
   * [Difficultés](https://github.com/robinp12/Projet-Admin/wiki/Mission-1---Difficult%C3%A9s)
 * Mission 2 : Mail
-  * [Avancement] (https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Avancement)
+  * [Avancement](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Avancement)
   * [Difficultés](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Difficult%C3%A9s)
 * Mission 3 : VoIP
   * [Avancement](https://github.com/robinp12/Projet-Admin/wiki/Mission-3---Avancement)
