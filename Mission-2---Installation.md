@@ -1,1 +1,1 @@
-Mission 2 - Installation
+Commande pour installer postfix : apt-get install postfix
