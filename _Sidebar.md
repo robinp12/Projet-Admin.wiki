@@ -12,7 +12,6 @@
   * [Maintenance](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Maintenance)
   * Monitoring
   * Troubleshooting
-  * [Avancement](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Avancement)
   * [Difficultés](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Difficult%C3%A9s)
 * Mission 3 : VoIP
   * Installation 
@@ -20,5 +19,4 @@
   * Maintenance
   * Monitoring
   * Troubleshooting
-  * Avancement
   * Difficultés
