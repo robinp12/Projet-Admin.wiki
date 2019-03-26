@@ -7,18 +7,6 @@ Nous allons créer un réseau pour l'entreprise WoodyToys.
 - Paquet Robin
 
 ### Missions : 
-- Première mission : Créer un serveur web et un serveur DNS.
-...
-
-Nous allons configurer les serveurs sur un VPS, on s'y connecte grâce a un système Linux ou le logiciel Putty.
-Premièrement, on met le VPS a jour grâce a la commande apt-get update.
-Ensuite on créer une clé rsa publique et privée pour une connexion securisée en ssh.
-Il a ensuite fallu installer et configurer fail2ban pour bannir certaines ip qui tentent de se connecter indéfiniment sur le vps.
-
-Pour installer bind9 (serveur DNS) : apt-get install bind9
-La configuration se passera alors dans le dossier /etc/bind/
-Dans le dossier bind, il a fallu créer un fichier db.wt3.ephec-ti.be et configurer le fichier named.conf.local
-
-Pour installer nginx (serveur web) : apt-get install nginx
-La configuration se passera alors dans le dossier /etc/nginx/
-Il a fallu créer les fichiers de chaque site dans le dossier "sites-available" et faire un lien avec le dossier "sites-enabled".
+- Mission 1 : Serveur web et serveur DNS.
+- Mission 2 : Serveur mail.
+- Mission 3 : VoIP.
