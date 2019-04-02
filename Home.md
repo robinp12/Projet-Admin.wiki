@@ -21,7 +21,7 @@ Nous avons créé une clé rsa publique et privée grâce au logiciel PuttyGen p
 Nous avons installé la clé publique dans le dossier '~/.ssh' et nous utilisons la clé privée pour nous connecter avec le logiciel Putty.
 Nous avons aussi installé et configuré fail2ban pour bannir les ip qui tentent de se connecter indéfiniment sur le VPS de manière frauduleuse 
 ### Schéma logique : 
- ![](https://raw.githubusercontent.com/robinp12/Projet-Admin/master/sch%C3%A9mas/WoodyToys.jpg)
+ ![](https://raw.githubusercontent.com/robinp12/Projet-Admin/master/sch%C3%A9mas/WoodyToys.png)
 
 ### Schéma physique : 
 ![](https://raw.githubusercontent.com/robinp12/Projet-Admin/master/sch%C3%A9mas/WoodyToysVps.png)
