@@ -1,3 +1,5 @@
+
+***
 La ligne de commande pour installer le container qui contient bind9 (serveur DNS) : 
 'sudo docker run -p 53:53 -p 53:53/udp -d he201609/dns:fin'
 
