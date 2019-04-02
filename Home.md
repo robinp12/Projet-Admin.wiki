@@ -24,4 +24,4 @@ Nous avons aussi installé et configuré fail2ban pour bannir les ip qui tentent
  ![](https://raw.githubusercontent.com/robinp12/Projet-Admin/master/sch%C3%A9mas/WoodyToys.jpg)
 
 ### Schéma physique : 
-![](https://raw.githubusercontent.com/robinp12/Projet-Admin/master/sch%C3%A9mas/WoodyToysVps.jpg)
+![](https://raw.githubusercontent.com/robinp12/Projet-Admin/master/sch%C3%A9mas/WoodyToysVps.png)
