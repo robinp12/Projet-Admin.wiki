@@ -6,3 +6,4 @@ Il faut ouvrir le port 53 en udp/tcp
 
 
 Pour installer nginx (serveur web) : apt-get install nginx
+'sudo docker run -p 80:80 -d he201609/web'
