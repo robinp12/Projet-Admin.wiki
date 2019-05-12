@@ -1,1 +1,1 @@
-Installation VOIP
+La ligne de commande pour installer le container qui contient asterisk et donc la VOIP
