@@ -4,4 +4,11 @@ Plus précisément :
 - Configuration des utilisateurs : users.conf                      
 - Configuration du Dialplan : extensions.conf                                                            
 
-Pour la configuration des utilisateurs, nous utilisons un template qui réduit le nombre de ligne a l'ajout d'un nouvel utilisateur.
+Pour la configuration des utilisateurs, nous utilisons un template qui réduit le nombre de ligne a l'ajout d'un nouvel utilisateur. (Qui dans notre cas, va faciliter la fusion avec la nouvelle entreprise.)
+ 
+Il y a plusieurs groupe pour la téléphonie : 
+- Les ouvriers
+- La secrétaire
+- Le service comptable 
+- Les commerciaux
+- La direction
