@@ -7,9 +7,9 @@ Plus précisément :
 
 Pour la configuration des utilisateurs, nous utilisons un template qui réduit le nombre de ligne a l'ajout d'un nouvel utilisateur. (Qui dans notre cas, va faciliter la fusion avec la nouvelle entreprise.)
  
-Il y a plusieurs groupe pour la téléphonie : 
-- Les ouvriers
-- La secrétaire
-- Le service comptable 
-- Les commerciaux
-- La direction
+Voici le plan de numérotation : 
+[1000] - La direction 
+[3000] - La secrétaire 
+[4000] - Le service comptable
+[5000] - Les commerciaux
+[6000] - Les ouvriers
