@@ -5,5 +5,4 @@ La ligne de commande pour installer le container qui contient bind9 (serveur DNS
 Il faut ouvrir le port 53 en udp/tcp
 
 
-Pour installer nginx (serveur web) : apt-get install nginx
-'sudo docker run -p 80:80 -d he201609/web:fin'
+Pour installer nginx (serveur web) :'sudo docker run -p 80:80 -d he201609/web:fin'
