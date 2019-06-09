@@ -4,4 +4,5 @@ Nous avons dû faire beaucoup de recherches sur internet pour pouvoir assimiler 
 
 ### Problèmes : 
 
-Le serveur DNS est désormais actif et prêt à l’utilisation. Nous arrivons à accéder aux sous domaines grâce à leurs url. L'accès à l’intranet n’est possible que par les ip des employés de l’entreprise en interne. Nous savons créer des images grâce aux fichiers DockerFile et les utiliser. Cependant nous n’avons toujours pas essayé avec le fichier Dockercompose. Nous avons besoin d'en apprendre davantage pour savoir comment l’utiliser et configurer.
+Nous avons réussi à créer des clés et certificat pour sécuriser nos pages et les atteindre en HTTPS mais lorsque nous lions les clés dans le fichier de configuration du service Nginx, le service se coupe totalement.
+Nous n'avons donc pas implémenté de clés SSL.
