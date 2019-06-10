@@ -10,6 +10,6 @@ Configurer :
 - le fichier 'named.conf.default-zones'
 
 Dans la DockerFile, nous avons précisé la copie de tous ces fichiers dans le dossier '/etc/bind/'
-
+***
 La configuration de Nginx se fera alors dans le dossier /etc/nginx/
 Il a fallu créer les fichiers de chaque site dans le dossier "sites-available" et faire un lien avec le dossier "sites-enabled".
