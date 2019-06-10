@@ -19,4 +19,4 @@
   * [Maintenance](https://github.com/robinp12/Projet-Admin/wiki/Mission-3-Maintenance)
   * [Monitoring](https://github.com/robinp12/Projet-Admin/wiki/Mission-3-Monitoring)
   * [Troubleshooting](https://github.com/robinp12/Projet-Admin/wiki/Mission-3---Troubleshooting)
-  * Difficultés
+  * [Difficultés](https://github.com/robinp12/Projet-Admin/wiki/Mission-3---Difficult%C3%A9s)
