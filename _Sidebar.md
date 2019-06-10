@@ -11,7 +11,7 @@
   * [Configuration](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Configuration)
   * [Maintenance](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Maintenance)
   * [Monitoring](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Monitoring)
-  * Troubleshooting
+  * [Troubleshooting](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Troubleshooting)
   * [Difficultés](https://github.com/robinp12/Projet-Admin/wiki/Mission-2---Difficult%C3%A9s)
 * Mission 3 : VoIP
   * [Installation](https://github.com/robinp12/Projet-Admin/wiki/Mission-3-Installation)
